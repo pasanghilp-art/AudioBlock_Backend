@@ -55,3 +55,4 @@ simulateUploadOld.js
 *.tmp
 *.bak
 config.bat
+.env*
